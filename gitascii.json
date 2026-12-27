@@ -1,0 +1,211 @@
+{
+  "username": "shanshan-3",
+  "widgets": [
+    {
+      "instanceId": "widget_5466f7ca-3542-4822-bd9d-184eacda5a62",
+      "widgetId": "tech-stack",
+      "name": "Tech-stack Widget",
+      "position": {
+        "x": 0,
+        "y": 248
+      },
+      "size": {
+        "width": 800,
+        "height": 140
+      },
+      "config": {
+        "selectedTechs": [],
+        "animationType": "fade-in",
+        "animationPreviewKey": 1798365294017,
+        "showTitle": true,
+        "customTitle": "Tech Stack",
+        "hideBorder": true,
+        "hideDecorations": false,
+        "perLine": 13,
+        "theme": "dark"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 1
+    },
+    {
+      "instanceId": "widget_c2669848-c715-4287-b72e-538fa4d8fb49",
+      "widgetId": "divider",
+      "name": "Divider Widget",
+      "position": {
+        "x": 0,
+        "y": 228
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "accentColor": "#88c0d0",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1798365294017
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 2
+    },
+    {
+      "instanceId": "widget_d2beae8f-75ad-4acb-97d3-33e7f373e6fe_0",
+      "widgetId": "divider",
+      "name": "Divider Widget (Cópia)",
+      "position": {
+        "x": 0,
+        "y": 384
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "accentColor": "#88c0d0",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1798365294017
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3
+    },
+    {
+      "instanceId": "widget_8b9651ca-ff5f-44b1-a699-d9349680eba0",
+      "widgetId": "ascii-text",
+      "name": "Ascii-text Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 124
+      },
+      "config": {
+        "customText": "SHANSHAN",
+        "asciiFont": "block",
+        "charSpacing": 1,
+        "fontSize": 12,
+        "charset": "default",
+        "customCharset": "",
+        "asciiLines": [
+          " ▄█████  ██    ██  ▄████▄  ██    ██  ▄█████  ██    ██  ▄████▄  ██    ██",
+          "██       ██    ██ ██    ██ ███   ██ ██       ██    ██ ██    ██ ███   ██",
+          " ▀████▄  ████████ ████████ ██▀█  ██  ▀████▄  ████████ ████████ ██▀█  ██",
+          "      ██ ██    ██ ██    ██ ██ ▀█ ██       ██ ██    ██ ██    ██ ██ ▀█ ██",
+          "██████▀  ██    ██ ██    ██ ██   ███ ██████▀  ██    ██ ██    ██ ██   ███"
+        ],
+        "accentColor": "#88c0d0",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1798365294017,
+        "lockAspectRatio": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4
+    },
+    {
+      "instanceId": "widget_2b433afb-40c7-4777-910d-44d729e4bad4",
+      "widgetId": "ascii-text",
+      "name": "Ascii-text Widget",
+      "position": {
+        "x": 212,
+        "y": 96
+      },
+      "size": {
+        "width": 376,
+        "height": 72
+      },
+      "config": {
+        "customText": "Aspiring Software Engineer + AI",
+        "asciiFont": "block",
+        "charSpacing": 1,
+        "fontSize": 12,
+        "charset": "default",
+        "customCharset": "",
+        "asciiLines": [
+          " ▄████▄   ▄█████  ███████▄ ████████ ███████▄ ████████ ██    ██  ▄████▄        ▄█████   ▄████▄  ████████ ████████ ██    ██  ▄████▄  ███████▄ ████████      ████████ ██    ██  ▄████▄  ████████ ██    ██ ████████ ████████ ███████▄                   ▄████▄  ████████",
+          "██    ██ ██       ██    ██    ██    ██    ██    ██    ███   ██ ██    ▀▀      ██       ██    ██ ██          ██    ██    ██ ██    ██ ██    ██ ██            ██       ███   ██ ██    ▀▀    ██    ███   ██ ██       ██       ██    ██        ██        ██    ██    ██   ",
+          "████████  ▀████▄  ███████▀    ██    ███████▀    ██    ██▀█  ██ ██  ████       ▀████▄  ██    ██ ██████      ██    ██ ▄▄ ██ ████████ ███████▀ ██████        ██████   ██▀█  ██ ██  ████    ██    ██▀█  ██ ██████   ██████   ███████▀      ██████      ████████    ██   ",
+          "██    ██       ██ ██          ██    ██  ▀██▄    ██    ██ ▀█ ██ ██    ██            ██ ██    ██ ██          ██    ████████ ██    ██ ██  ▀██▄ ██            ██       ██ ▀█ ██ ██    ██    ██    ██ ▀█ ██ ██       ██       ██  ▀██▄        ██        ██    ██    ██   ",
+          "██    ██ ██████▀  ██       ████████ ██    ██ ████████ ██   ███  ▀████▀       ██████▀   ▀████▀  ██          ██    ██    ██ ██    ██ ██    ██ ████████      ████████ ██   ███  ▀████▀  ████████ ██   ███ ████████ ████████ ██    ██                  ██    ██ ████████"
+        ],
+        "animationType": "fade-in",
+        "animationPreviewKey": 1798365294017
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 5
+    },
+    {
+      "instanceId": "widget_f941376b-fa37-445e-98c4-634691eb2b83",
+      "widgetId": "asciiprofile-heatmap",
+      "name": "Asciiprofile-heatmap Widget",
+      "position": {
+        "x": 10,
+        "y": 430
+      },
+      "size": {
+        "width": 780,
+        "height": 240
+      },
+      "config": {
+        "accentColor": "#ffa657",
+        "staticMode": false,
+        "paletteIndex": 2,
+        "palette": [
+          "#161b22",
+          "#1f2937",
+          "#3b82f6",
+          "#60a5fa",
+          "#93c5fd",
+          "#c084fc"
+        ],
+        "animationType": "fade-in",
+        "animationPreviewKey": 1798365294017
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_8364b75e-7314-4cfd-be43-3cabe8e4abda_0",
+      "widgetId": "divider",
+      "name": "Divider Widget (Cópia) (Cópia)",
+      "position": {
+        "x": 0,
+        "y": 686
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "accentColor": "#88c0d0",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1798365294017
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "textColor": "#e5e5e5",
+    "accentColor": "#c5ff4a",
+    "borderColor": "#252525",
+    "fontFamily": "DM Sans",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "blank"
+  },
+  "templateId": "blank",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1798365402548_h28vb",
+    "updatedAt": "2026-12-27T09:56:46.801Z"
+  }
+}
