@@ -137,58 +137,6 @@
       "locked": false,
       "visible": true,
       "zIndex": 5
-    },
-    {
-      "instanceId": "widget_f941376b-fa37-445e-98c4-634691eb2b83",
-      "widgetId": "asciiprofile-heatmap",
-      "name": "Asciiprofile-heatmap Widget",
-      "position": {
-        "x": 10,
-        "y": 430
-      },
-      "size": {
-        "width": 780,
-        "height": 240
-      },
-      "config": {
-        "accentColor": "#ffa657",
-        "staticMode": false,
-        "paletteIndex": 2,
-        "palette": [
-          "#161b22",
-          "#1f2937",
-          "#3b82f6",
-          "#60a5fa",
-          "#93c5fd",
-          "#c084fc"
-        ],
-        "animationType": "fade-in",
-        "animationPreviewKey": 1798365294017
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 6
-    },
-    {
-      "instanceId": "widget_8364b75e-7314-4cfd-be43-3cabe8e4abda_0",
-      "widgetId": "divider",
-      "name": "Divider Widget (Cópia) (Cópia)",
-      "position": {
-        "x": 0,
-        "y": 686
-      },
-      "size": {
-        "width": 800,
-        "height": 30
-      },
-      "config": {
-        "accentColor": "#88c0d0",
-        "animationType": "fade-in",
-        "animationPreviewKey": 1798365294017
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 7
     }
   ],
   "globalStyles": {
@@ -205,7 +153,7 @@
   "templateId": "blank",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798365402548_h28vb",
-    "updatedAt": "2026-12-27T09:56:46.801Z"
+    "revision": "rev_1798365748026_h3jl5",
+    "updatedAt": "2026-12-27T10:02:32.527Z"
   }
 }
