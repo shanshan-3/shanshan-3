@@ -34,7 +34,7 @@
       "name": "Divider Widget",
       "position": {
         "x": 0,
-        "y": 228
+        "y": 240
       },
       "size": {
         "width": 800,
@@ -55,7 +55,7 @@
       "name": "Divider Widget (Cópia)",
       "position": {
         "x": 0,
-        "y": 384
+        "y": 376
       },
       "size": {
         "width": 800,
@@ -153,7 +153,7 @@
   "templateId": "blank",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798365748026_h3jl5",
-    "updatedAt": "2026-12-27T10:02:32.527Z"
+    "revision": "rev_1798365811426_f7qeq",
+    "updatedAt": "2026-12-27T10:03:35.415Z"
   }
 }
