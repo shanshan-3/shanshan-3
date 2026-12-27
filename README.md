@@ -1,5 +1,15 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shanshan-3/shanshan-3/gitascii/profiles/default/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shanshan-3/shanshan-3/gitascii/profiles/default/light.svg">
-  <img alt="GitAscii Profile" src="https://raw.githubusercontent.com/shanshan-3/shanshan-3/gitascii/profiles/default/dark.svg" width="100%">
-</picture>
+<p align="center">
+  <img src="./banner.svg" alt="SHANSHAN — ASPIRING SOFTWARE ENGINEER + AI" width="100%" />
+</p>
+
+<img src="./divider.svg" width="100%" alt="" />
+
+### Tech Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,css,php,html,py,java,react,tailwind,bootstrap,nodejs,express,mysql,supabase,git,github,vscode,vite&perline=13" alt="Tech Stack" />
+  </a>
+</p>
+
+<img src="./divider.svg" width="100%" alt="" />

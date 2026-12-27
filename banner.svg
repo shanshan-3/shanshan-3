@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="100%" height="100%">
+  <rect width="1000" height="320" fill="#000000" />
+
+  <!-- Pixel-art "SHANSHAN" (8 letters x 6 cols + 7 gaps x 1 col = 55 cols; cell=14px => width=770px, x0=115, y0=36) -->
+  <g fill="#8CC2D5">
+    <!-- S (col 0..5, x=115) -->
+    <rect x="129" y="36" width="56" height="14" />
+    <rect x="115" y="50" width="28" height="14" /><rect x="171" y="50" width="28" height="14" />
+    <rect x="115" y="64" width="28" height="14" />
+    <rect x="129" y="78" width="56" height="14" />
+    <rect x="171" y="92" width="28" height="14" />
+    <rect x="115" y="106" width="28" height="14" /><rect x="171" y="106" width="28" height="14" />
+    <rect x="129" y="120" width="56" height="14" />
+
+    <!-- H (col 7..12, x=213) -->
+    <rect x="213" y="36" width="28" height="98" />
+    <rect x="269" y="36" width="28" height="98" />
+    <rect x="241" y="78" width="28" height="14" />
+
+    <!-- A (col 14..19, x=311) -->
+    <rect x="325" y="36" width="56" height="14" />
+    <rect x="311" y="50" width="28" height="84" />
+    <rect x="367" y="50" width="28" height="84" />
+    <rect x="339" y="78" width="28" height="14" />
+
+    <!-- N (col 21..26, x=409) -->
+    <rect x="409" y="36" width="28" height="98" />
+    <rect x="465" y="36" width="28" height="98" />
+    <rect x="437" y="50" width="14" height="28" />
+    <rect x="451" y="78" width="14" height="28" />
+
+    <!-- S (col 28..33, x=507) -->
+    <rect x="521" y="36" width="56" height="14" />
+    <rect x="507" y="50" width="28" height="14" /><rect x="563" y="50" width="28" height="14" />
+    <rect x="507" y="64" width="28" height="14" />
+    <rect x="521" y="78" width="56" height="14" />
+    <rect x="563" y="92" width="28" height="14" />
+    <rect x="507" y="106" width="28" height="14" /><rect x="563" y="106" width="28" height="14" />
+    <rect x="521" y="120" width="56" height="14" />
+
+    <!-- H (col 35..40, x=605) -->
+    <rect x="605" y="36" width="28" height="98" />
+    <rect x="661" y="36" width="28" height="98" />
+    <rect x="633" y="78" width="28" height="14" />
+
+    <!-- A (col 42..47, x=703) -->
+    <rect x="717" y="36" width="56" height="14" />
+    <rect x="703" y="50" width="28" height="84" />
+    <rect x="759" y="50" width="28" height="84" />
+    <rect x="731" y="78" width="28" height="14" />
+
+    <!-- N (col 49..54, x=801) -->
+    <rect x="801" y="36" width="28" height="98" />
+    <rect x="857" y="36" width="28" height="98" />
+    <rect x="829" y="50" width="14" height="28" />
+    <rect x="843" y="78" width="14" height="28" />
+  </g>
+
+  <!-- Subtitle -->
+  <text
+    x="500"
+    y="196"
+    text-anchor="middle"
+    fill="#B8F338"
+    font-family="'Courier New', Consolas, monospace"
+    font-size="24"
+    font-weight="700"
+    letter-spacing="3"
+  >ASPIRING SOFTWARE ENGINEER + AI</text>
+</svg>
