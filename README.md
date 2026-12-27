@@ -2,7 +2,7 @@
   <img src="./banner.svg" alt="SHANSHAN — ASPIRING SOFTWARE ENGINEER + AI" width="100%" />
 </p>
 
-<img src="./divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" height="4" alt="" />
 
 ### Tech Stack
 
@@ -12,4 +12,4 @@
   </a>
 </p>
 
-<img src="./divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" height="4" alt="" />
