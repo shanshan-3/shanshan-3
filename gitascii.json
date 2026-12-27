@@ -147,13 +147,13 @@
     "fontFamily": "DM Sans",
     "borderRadius": 0,
     "padding": 24,
-    "themeMode": "dark",
+    "themeMode": "auto",
     "templateStyle": "blank"
   },
   "templateId": "blank",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798366208864_eys8z",
-    "updatedAt": "2026-12-27T10:10:12.597Z"
+    "revision": "rev_1798366310315_acgke",
+    "updatedAt": "2026-12-27T10:11:53.952Z"
   }
 }
